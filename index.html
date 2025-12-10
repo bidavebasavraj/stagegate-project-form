@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<title>Stagegate - New CSC Project</title>
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<table>
+<tr>
+<td colspan="12" class="header">Stagegate - New CSC Project</td>
+</tr>
+<!-- ROW 1 -->
+<tr>
+<td class="label-cell">Date</td>
+<td class="editable"><input id="date" type="date"></td>
+<td class="label-cell">ofi Sales Person</td>
+<td class="editable"><input id="spoc" type="text"></td>
+<td class="label-cell">Customer</td>
+<td class="editable"><input id="customer" type="text"></td>
+<td class="label-cell">Customer Channel</td>
+<td class="editable">
+<select id="customer_channel">
+<option value="">-- Select --</option>
+<option>CPG</option>
+<option>QSR</option>
+<option>HoReCa</option>
+<option>Others</option>
+</select>
+</td>
+<td class="readonly" colspan="4"><span></span></td>
+</tr>
+<!-- ROW 2 -->
+<tr>
+<td class="label-cell">Customer POC Name</td>
+<td class="editable"><input id="customer_poc_name" type="text"></td>
+<td class="label-cell">Designation</td>
+<td class="editable"><input id="customer_poc_designation" type="text"></td>
+<td class="label-cell">Customer Email Address</td>
+<td class="editable"><input id="customer_email" type="email"></td>
+<td class="label-cell">POC Phone Number</td>
+<td class="editable"><input id="customer_phone" type="number"></td>
+<td class="readonly" colspan="4"><span></span></td>
+</tr>
+<!-- PROJECT DETAILS -->
+<tr><td colspan="12" class="section-title">Project Details</td></tr>
+<!-- PRODUCT CATEGORY + PRODUCT + DEMAND + APPLICATION -->
+<tr>
+<td class="label-cell">Product Category</td>
+<td class="editable">
+<select id="product_category">
+<option value="">-- Select --</option>
+<option value="Bakery">Bakery</option>
+<option value="Beverages">Beverages</option>
+<option value="Chocolate & Confectionary">Chocolate & Confectionary</option>
+<option value="Dairy & Desserts">Dairy & Desserts</option>
+<option value="Savoury & Culinary">Savoury & Culinary</option>
+<option value="Snacking">Snacking</option>
+</select>
+</td>
+<td class="label-cell">Product</td>
+<td class="editable" colspan="2"><input id="product" type="text"></td>
+<td class="label-cell">Total annual demand (MT)</td>
+<td class="editable"><input id="project_total_demand" type="number"></td>
+<td class="label-cell">Application</td>
+<td class="editable" colspan="4"><input id="application" type="text"></td>
+</tr>
+<!-- Type of Project -->
+<tr>
+<td class="label-cell">Type of Project</td>
+<td class="editable" colspan="5">
+<select id="type_of_project">
+<option value="">-- Select --</option>
+<option>Product benchmarking</option>
+<option>New product development</option>
+<option>Process Innovation</option>
+<option>Defend existing sale</option>
+</select>
+</td>
+<td class="label-cell">CSC Support Required</td>
+<td class="editable"><select id="csc_rnd"><option>Select</option><option>R&D</option><option>N/A</option></select></td>
+<td class="editable"><select id="csc_pack"><option>Select</option><option>Packaging</option><option>N/A</option></select></td>
+<td class="editable"><select id="csc_reg"><option>Select</option><option>Regulatory</option><option>N/A</option></select></td>
+<td class="readonly" colspan="2"><span></span></td>
+</tr>
+<!-- Description -->
+<tr>
+<td class="label-cell">Product Description</td>
+<td class="editable" colspan="11"><input id="product_description" type="text"></td>
+</tr>
+<!-- Packaging & Market -->
+<tr>
+<td class="label-cell">Packaging material</td>
+<td class="editable" colspan="3"><input id="packaging" type="text"></td>
+<td class="label-cell">Benchmark Sample</td>
+<td class="editable" colspan="3"><input id="benchmark" type="text"></td>
+<td class="label-cell">Target market</td>
+<td class="editable" colspan="3">
+<select id="target_market">
+<option value="">-- Select --</option>
+<option>Pan India</option>
+<option>North India</option>
+<option>West India</option>
+<option>South India</option>
+<option>East India</option>
+<option>Central India</option>
+<option>Middle East</option>
+<option>APAC</option>
+<option>Europe</option>
+<option>North America</option>
+<option>North Africa</option>
+<option>Nepal</option>
+</select>
+</td>
+</tr>
+<!-- Price & Delivery -->
+<tr>
+<td class="label-cell">Target Selling Price (INR/Kg)</td>
+<td class="editable" colspan="3"><input id="target_price" type="number"></td>
+<td class="label-cell">Delivery Terms</td>
+<td class="editable" colspan="3">
+<select id="delivery_terms">
+<option></option><option>EXW</option><option>DEL</option>
+</select>
+</td>
+<td class="label-cell">Shelf Life (months)</td>
+<td class="editable" colspan="3"><input id="shelf_life" type="number"></td>
+</tr>
+<!-- Claims -->
+<tr>
+<td class="label-cell">Any product claims?</td>
+<td class="editable" colspan="5"><input id="claims" type="text"></td>
+<td class="label-cell">Any other requirements?</td>
+<td class="editable" colspan="5"><input id="other_requirements" type="text"></td>
+</tr>
+<!-- Dates -->
+<tr>
+<td class="label-cell">First sample submission</td>
+<td class="editable" colspan="5"><input id="first_sample_date" type="date"></td>
+<td class="label-cell">Expected closure date</td>
+<td class="editable" colspan="5"><input id="closure_date" type="date"></td>
+</tr>
+<!-- COMMERCIAL DETAILS -->
+<tr><td colspan="12" class="section-title">Commercial Details</td></tr>
+<tr>
+<!-- Manufacturing Site moved to first position -->
+<td class="label-cell">Manufacturing Site</td>
+<td class="editable">
+<select id="manufacturing_site">
+<option value="">-- Select --</option>
+<option>In N Out</option>
+<option>Delish Foods</option>
+<option>Rajhans Nutriments</option>
+<option>3F</option>
+<option>Sai Pro</option>
+<option>Parsons</option>
+<option>ofi Kochi</option>
+<option>Agrostarc</option></select>
+</td>
+<!-- Expected GC% after Manufacturing Site -->
+<td class="label-cell">Expected GC% Margin</td>
+<td id="gc_margin_cell" class="editable">
+<input id="gc_margin" type="number">
+</td>
+<td class="label-cell">Total annual demand (MT)</td>
+<td class="readonly"><span id="commercial_total_demand"></span></td>
+<td class="label-cell">Total Potential ($M)</td>
+<td class="readonly"><span id="total_potential"></span></td>
+<!-- NEW FIELD -->
+<td class="label-cell">Total Potential GC ($M)</td>
+<td class="readonly"><span id="total_potential_gc"></span></td>
+<td class="readonly" colspan="2"><span></span></td>
+</tr>
+<tr>
+<td class="label-cell">Annual expected volume (MT)</td>
+<td class="editable"><input id="volume_first_order" type="number"></td>
+<td class="label-cell">Annual expected revenue ($M)</td>
+<td class="readonly"><span id="revenue_first_order"></span></td>
+<td class="label-cell">Annual GC Margin ($M)</td>
+<td class="readonly"><span id="annual_gc_usd"></span></td>
+<td class="readonly" colspan="6"><span></span></td>
+</tr>
+<!-- Project Score -->
+<tr>
+<td class="label-cell">Project Score</td>
+<td class="readonly" colspan="11">
+<span id="project_score"></span>
+</td>
+</tr>
+<tr id="justification_row" style="display:none;">
+<td class="label-cell">Justification for proceeding</td>
+<td class="editable" colspan="11">
+<input type="text" colspan="11" id="project_justification" placeholder="Explain why this project should proceed despite a medium score"></input>
+</td>
+<tr>
+<td colspan="12" style="text-align:center; padding:16px;">
+<button id="compute_score_btn" style="padding:10px 20px; font-size:16px;">
+           Compute Score
+</button>
+<button id="show_rmc_btn" style="padding:10px 20px; font-size:16px; margin-left:10px;">
+           Show RMC
+</button>
+<button id="generate_pdf_btn" style="padding:10px 20px; font-size:16px; margin-left: 10px;">
+           Generate PDF
+</button>
+</td>
+</tr>
+
+</table>
+
+<!-- RMC OUTPUT TABLE -->
+<div id="rmc_result_container" style="margin-top:25px; display:none;">
+<table>
+<tr><td colspan="12" class="section-title">Target RMC Calculation</td></tr>
+<tr>
+<td class="label-cell">Target Selling Price (INR/kg)</td>
+<td class="readonly"><span id="rmc_target_price"></span></td>
+<td class="readonly" colspan="10"></td>
+</tr>
+<tr>
+<td class="label-cell">Freight Cost (INR/kg)</td>
+<td class="readonly"><span id="rmc_freight"></span></td>
+<td class="label-cell">Freight Comment</td>
+<td class="readonly" colspan="9"><span id="rmc_freight_comment"></span></td>
+</tr>
+<tr>
+<td class="label-cell">Ex-Works Selling Price (INR/kg)</td>
+<td class="readonly"><span id="rmc_exworks"></span></td>
+<td class="readonly" colspan="10"></td>
+</tr>
+<tr>
+<td class="label-cell">Margin (INR/kg)</td>
+<td class="readonly"><span id="rmc_margin"></span></td>
+<td class="readonly" colspan="10"></td>
+</tr>
+<tr>
+<td class="label-cell">Packing Material Cost (INR/kg)</td>
+<td class="readonly"><span id="rmc_packing"></span></td>
+<td class="readonly" colspan="10"></td>
+</tr>
+<tr>
+<td class="label-cell">Conversion Cost (INR/kg)</td>
+<td class="readonly"><span id="rmc_conversion"></span></td>
+<td class="readonly" colspan="10"></td>
+</tr>
+<tr>
+<td class="label-cell">RMC with Loss (2%)</td>
+<td class="readonly"><span id="rmc_without_loss"></span></td>
+<td class="readonly" colspan="10"></td>
+</tr>
+<tr>
+<td class="label-cell">Target RMC (without loss)</td>
+<td class="readonly"><span id="rmc_loss"></span></td>
+<td class="readonly" colspan="10"></td>
+</tr>
+</table>
+</div>
+
+<!-- External JS -->
+<script src="script.js"></script>
+<script src="score.js"></script>
+<script src="rmc.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="pdf.js"></script>
+
+</body>
+</html>

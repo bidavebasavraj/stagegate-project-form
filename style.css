@@ -1,0 +1,64 @@
+@font-face {
+   font-family: 'CenturyGothicLocal';
+   src: local('Century Gothic'), local('CenturyGothic');
+}
+body, table, th, td, input, select, textarea, option {
+   font-family: 'CenturyGothicLocal', 'Century Gothic', sans-serif !important;
+   text-align: left !important;
+}
+table {
+   border-collapse: collapse;
+   width: 100%;
+   table-layout: fixed;
+}
+th, td {
+   border: 1px solid #777;
+   padding: 6px 8px;
+   height: 48px;
+   font-size: 14px;
+   vertical-align: middle;
+   white-space: normal !important;
+   word-wrap: break-word;
+   overflow-wrap: break-word;
+}
+/* Headers */
+.header {
+   background-color: #870064;
+   color: white;
+   font-weight: bold;
+   font-size: 18px;
+}
+.section-title {
+   background-color: #F4E7F0;
+   font-weight: bold;
+}
+/* Label cells */
+.label-cell {
+   background-color: #F2EEF1;
+   font-weight: bold;
+}
+/* Editable cells */
+.editable {
+   background-color: white;
+}
+input, select {
+   width: 98%;
+   border: none;
+   padding: 4px;
+   background: white;
+}
+/* Readonly cells */
+.readonly {
+   background-color: #F2EEF1 !important;
+   font-weight: bold !important;
+}
+.readonly span {
+   font-weight: bold !important;
+   display: block;
+   width: 100%;
+   padding: 4px 0;
+}
+* {
+   -webkit-font-smoothing: antialiased;
+   text-rendering: optimizeLegibility;
+}
