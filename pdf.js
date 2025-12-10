@@ -37,6 +37,13 @@ document.addEventListener("DOMContentLoaded", () => {
                return;
            }
        }
+	   if (scoreVal >= 0.6) {
+           const justification = "a";
+           if (justification === "") {
+               alert("Justification required for PDF generation (score 0.3 – 0.6).");
+               return;
+           }
+       }
        /* -----------------------------------------------
           3. Validate all fields in the form
        ------------------------------------------------ */
